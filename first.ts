@@ -9,10 +9,10 @@ console.log(mark[0]);
 console.log("name : %s %s \nmark : %d",fname,sname,mark);
 console.log("pass : ",pass);
 console.log(class[2]);*/
-let name1: string = "kim";
-let age: number = 40;
-let jop: string = "world_commander";
-let class1: string[] = ["as1","ww1","gg"];
+let name1: string = "kobsuk lounkho";
+let age: number = 20;
+let jop: string = "scientist";
+let class1: string[] = ["science","math","chemistry"];
 let score: number[] = [90,95,99];
 let total: number = score[0] + score[1] + score[2];
 
